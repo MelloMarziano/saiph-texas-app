@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "63064187738",
-    "project_id": "saiph-1de28",
-    "storage_bucket": "saiph-1de28.firebasestorage.app"
+    "project_number": "193500766192",
+    "project_id": "saiph-texas",
+    "storage_bucket": "saiph-texas.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:63064187738:android:aba1985f3135730057c963",
+        "mobilesdk_app_id": "1:193500766192:android:f56f142e45028ac0ac0735",
         "android_client_info": {
           "package_name": "com.example.dumcapp"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAFFNtoffcpaq3fnTPJBKmVqgfnBTLtCFw"
+          "current_key": "AIzaSyARj1ioB-bCSVyInJ535nLXBQ285rgoa14"
         }
       ],
       "services": {
